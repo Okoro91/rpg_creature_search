@@ -1,0 +1,279 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  color: #e6e6e6;
+  min-height: 100vh;
+  padding: 2rem;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem;
+  background-color: rgba(30, 30, 46, 0.8);
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  color: #ffcc00;
+  text-shadow: 0 0 10px rgba(255, 204, 0, 0.5);
+}
+
+.subtitle {
+  font-size: 1.1rem;
+  color: #a0a0c0;
+  margin-bottom: 1.5rem;
+}
+
+.search-container {
+  display: flex;
+  margin-bottom: 2rem;
+  gap: 10px;
+}
+
+#search-input {
+  flex: 1;
+  padding: 12px 15px;
+  border: none;
+  border-radius: 8px;
+  background-color: #2a2a3e;
+  color: #e6e6e6;
+  font-size: 1rem;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+#search-input:focus {
+  box-shadow: 0 0 0 2px #ffcc00;
+}
+
+#search-button {
+  padding: 12px 25px;
+  background-color: #ffcc00;
+  color: #1a1a2e;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+#search-button:hover {
+  background-color: #ffd633;
+  transform: translateY(-2px);
+}
+
+.creature-display {
+  display: none;
+  background-color: #2a2a3e;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-top: 1.5rem;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.creature-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #444466;
+}
+
+.creature-name-id {
+  display: flex;
+  flex-direction: column;
+}
+
+#creature-name {
+  font-size: 2rem;
+  color: #ffcc00;
+  margin-bottom: 0.2rem;
+}
+
+#creature-id {
+  font-size: 1.2rem;
+  color: #a0a0c0;
+}
+
+.weight-height {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+#weight,
+#height {
+  font-size: 1.1rem;
+  margin-bottom: 0.3rem;
+}
+
+.details {
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  background-color: #3a3a4e;
+  border-radius: 10px;
+}
+
+.creature-body {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  border-top: 1px solid #444466;
+}
+
+.stats-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.stat-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid #3a3a4e;
+}
+
+.stat-name {
+  font-weight: bold;
+  color: #a0a0c0;
+}
+
+.stat-value {
+  color: #ffcc00;
+  font-weight: bold;
+}
+
+.types-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.types-title {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  color: #a0a0c0;
+}
+
+#types {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.type {
+  padding: 8px 15px;
+  border-radius: 20px;
+  font-weight: bold;
+  color: #1a1a2e;
+  text-align: center;
+  min-width: 80px;
+}
+
+.type-fire {
+  background-color: #ff6b35;
+}
+
+.type-water {
+  background-color: #3498db;
+}
+
+.type-rock {
+  background-color: #b8a038;
+}
+
+.placeholder {
+  text-align: center;
+  padding: 3rem;
+  color: #666688;
+  font-style: italic;
+}
+
+@media (max-width: 768px) {
+  .creature-body {
+    grid-template-columns: 1fr;
+  }
+
+  .container {
+    padding: 1rem;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+}
+
+.type-electric {
+  background-color: #f8d030;
+}
+
+.type-grass {
+  background-color: #78c850;
+}
+
+.type-ice {
+  background-color: #98d8d8;
+}
+
+.type-ground {
+  background-color: #e0c068;
+}
+
+.type-bug {
+  background-color: #a8b820;
+}
+
+.type-dark {
+  background-color: #705848;
+}
+
+.type-dragon {
+  background-color: #7038f8;
+}
+
+.type-fairy {
+  background-color: #ee99ac;
+}
+
+.type-fighting {
+  background-color: #c03028;
+}
+
+.type-flying {
+  background-color: #a890f0;
+}
+
+.type-ghost {
+  background-color: #705898;
+}
+
+.type-normal {
+  background-color: #a8a878;
+}
+
+.type-poison {
+  background-color: #a040a0;
+}
+
+.type-psychic {
+  background-color: #f85888;
+}
+
+.type-steel {
+  background-color: #b8b8d0;
+}

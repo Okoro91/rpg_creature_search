@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RPG Creature Search</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <header>
+        <h1>RPG Creature Search</h1>
+        <p class="subtitle">
+          Search for creatures from the RPG world by name or ID
+        </p>
+      </header>
+
+      <div class="search-container">
+        <input
+          type="text"
+          id="search-input"
+          placeholder="Enter creature name or ID..."
+          required
+        />
+        <button id="search-button">Search</button>
+      </div>
+
+      <div class="creature-display" id="creature-display">
+        <div class="creature-header">
+          <div class="creature-name-id">
+            <div id="creature-name">Creature Name</div>
+            <div id="creature-id">#000</div>
+          </div>
+          <div class="weight-height">
+            <div id="weight">Weight: 0</div>
+            <div id="height">Height: 0</div>
+          </div>
+        </div>
+
+        <div class="details">
+          <div id="special-name"></div>
+          <div id="special-description"></div>
+        </div>
+
+        <div class="creature-body">
+          <div class="stats-container">
+            <div class="stat-row">
+              <span class="stat-name">HP</span>
+              <span class="stat-value" id="hp">0</span>
+            </div>
+            <div class="stat-row">
+              <span class="stat-name">Attack</span>
+              <span class="stat-value" id="attack">0</span>
+            </div>
+            <div class="stat-row">
+              <span class="stat-name">Defense</span>
+              <span class="stat-value" id="defense">0</span>
+            </div>
+            <div class="stat-row">
+              <span class="stat-name">Special Attack</span>
+              <span class="stat-value" id="special-attack">0</span>
+            </div>
+            <div class="stat-row">
+              <span class="stat-name">Special Defense</span>
+              <span class="stat-value" id="special-defense">0</span>
+            </div>
+            <div class="stat-row">
+              <span class="stat-name">Speed</span>
+              <span class="stat-value" id="speed">0</span>
+            </div>
+          </div>
+
+          <div class="types-container">
+            <div class="types-title">Types</div>
+            <div id="types"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="placeholder" id="placeholder">
+        Search for a creature to see its stats and attributes
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
